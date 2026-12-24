@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Raghav Kochhar -- ML Engineer</title>
+    <title>Raghav Kochhar -- AI/ML Engineer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400&family=Noto+Serif:wght@400&family=Noto+Sans+Mono:wght@400&display=swap" rel="stylesheet">
@@ -358,14 +358,14 @@
     <div class="container">
         <header>
             <h1 class="name">Raghav Kochhar</h1>
-            <p class="title">Artificial Intelligence and Machine Learning Engineer</p>
+            <p class="title">AI/ML Engineer</p>
             <div class="contact-bar">
                 <a href="tel:+17789553597">+1 778-955-3597</a>
                 <a href="mailto:raghavkochhar007@gmail.com">raghavkochhar007@gmail.com</a>
                 <a href="https://linkedin.com/in/raghavkochhar007" target="_blank">linkedin.com/in/raghavkochhar007</a>
                 <a href="https://github.com/Raghav-Kochhar" target="_blank">github.com/Raghav-Kochhar</a>
-                <span>Delta, BC, Canada</span>
-                <span>Canadian Permanent Resident</span>
+                <span>Metro Vancouver, BC, Canada</span>
+                <span>Canadian permanent resident</span>
             </div>
         </header>
 
@@ -375,42 +375,57 @@
                 <h2 class="section-title">Summary</h2>
             </div>
             <p class="summary-text">
-                AI/ML Engineer with B.Tech in AI/ML building production ML on streaming data (Pub/Sub, Dataflow/Beam, Cloud Run, AlloyDB) for waste-to-energy truck monitoring (3K events/day), plus vision and LLM automation.
+                AI engineer who builds LLM and computer vision systems, tests them on hand-labelled data, and runs them in production on Google Cloud.
             </p>
         </section>
 
         <section>
             <div class="section-header">
                 <span class="section-number">02</span>
-                <h2 class="section-title">Education</h2>
+                <h2 class="section-title">Experience</h2>
             </div>
-
-            <div class="education-item">
-                <div class="education-header">
-                    <h3 class="education-school">Vivekananda Institute of Professional Studies -- Technical Campus</h3>
-                    <span class="education-date">2021 -- 2025</span>
+            <div class="item">
+                <div class="item-header">
+                    <h3 class="item-title">AI/ML Engineer at an industrial AI startup</h3>
+                    <span class="item-meta">August 2025 -- Present</span>
                 </div>
-                <p class="education-degree">Bachelor of Technology in Artificial Intelligence and Machine Learning (CGPA: 9.03/10)</p>
+                <ul class="item-bullets">
+                    <li>LLM and vision-language systems: evaluation sets, model comparison, prompt and label design</li>
+                    <li>Computer vision: detector training, INT8 quantization, and inference on small on-site computers</li>
+                    <li>Production Python: event-driven services, streaming pipelines, automated testing and CI/CD on Google Cloud</li>
+                </ul>
             </div>
         </section>
 
         <section>
             <div class="section-header">
                 <span class="section-number">03</span>
-                <h2 class="section-title">Experience</h2>
+                <h2 class="section-title">Projects</h2>
+            </div>
+            <div class="item">
+                <div class="item-header">
+                    <h3 class="item-title"><a href="https://github.com/Raghav-Kochhar/bdictate" target="_blank">Offline dictation for Windows -></a></h3>
+                </div>
+                <ul class="item-bullets">
+                    <li>Speech-to-text engine for CPU with no ML library: Conformer encoder, transformer decoder, 8-bit kernels</li>
+                </ul>
             </div>
 
             <div class="item">
                 <div class="item-header">
-                    <h3 class="item-title">Artificial Intelligence and Machine Learning Engineer, Jaipur Robotics</h3>
-                    <span class="item-meta">August 2025 -- Present</span>
+                    <h3 class="item-title"><a href="https://github.com/Raghav-Kochhar/rune-decks" target="_blank">Slide tool for AI agents -></a></h3>
                 </div>
                 <ul class="item-bullets">
-                    <li>Streaming and Data: Architected an Apache Beam (Python) streaming pipeline merging detection streams with plate normalization and confidence-ranked dedup (3K events/day, 4,800+ truck fleet, 13-min average end-to-end processing) into AlloyDB truck-session state</li>
-                    <li>Computer Vision: Engineered waste-area polygon segmentation and alert-image processing services (1.6K boxes/day); supported LiDAR volume measurement (8.6K scans and 55M cubic meters/month)</li>
-                    <li>GenAI and Automation: Developed Gemini-based alert-visibility tracking (first/last-seen timestamps) and LLM-based alert classification across 9 plant sites (3.2K annotation tasks/month, under a minute to complete on average)</li>
-                    <li>Automated Analytics and Reporting: Automated truck-video and material-mixing analysis (1.3K analyses/day) feeding generated reports, reducing manual review effort</li>
-                    <li>Platform: Shipped an async timelapse-video platform (FastAPI, GCS, Cloud Tasks, Streamlit) attaching video to 99% of sessions; modeled truck-tracking data in Django/AlloyDB</li>
+                    <li>Rust program with an MCP server; checks the slides an agent writes and returns exact fix hints</li>
+                </ul>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <h3 class="item-title"><a href="https://github.com/Raghav-Kochhar/deepagent" target="_blank">Coding agent -></a></h3>
+                </div>
+                <ul class="item-bullets">
+                    <li>Python; tool calling, saved sessions, context compaction, permission checks and plug-ins</li>
                 </ul>
             </div>
         </section>
@@ -420,26 +435,14 @@
                 <span class="section-number">04</span>
                 <h2 class="section-title">Research</h2>
             </div>
-
             <div class="item">
                 <div class="item-header">
-                    <h3 class="item-title">Efficient Adaptation of Lightweight LLMs (B.Tech Major Project)</h3>
-                    <span class="item-meta">ICAAI 2025, Springer - First author; accepted</span>
+                    <h3 class="item-title">Efficient Adaptation of Lightweight LLMs</h3>
+                    <span class="item-meta">ICAAI 2025, first author, accepted</span>
                 </div>
                 <ul class="item-bullets">
-                    <li>Benchmarked Baseline, T-Free, STELLA, and Combined on SST-2, MultiNLI, and SNLI (single RTX 3060 GPU)</li>
-                    <li>T-Free cut embedding parameters 74% with an accuracy trade-off; STELLA-tuned variant led at 0.784 SST-2 accuracy</li>
-                </ul>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <h3 class="item-title">Health Helix: Connecting You to Better Health</h3>
-                    <span class="item-meta">COM-IT-CON 2024, Taylor & Francis</span>
-                </div>
-                <ul class="item-bullets">
-                    <li>Presented at the International Conference on Progressive Computational Intelligence; architected a unified healthcare platform</li>
-                    <li>Designed engagement workflows with automated AI alerts and scheduling integration aimed at reducing clinic no-show rates</li>
+                    <li>Compared T-Free embeddings and STELLA fine-tuning on SST-2, MultiNLI and SNLI with one RTX 3060</li>
+                    <li>T-Free cut embedding parameters by 74%, at some cost in accuracy</li>
                 </ul>
             </div>
         </section>
@@ -447,84 +450,39 @@
         <section>
             <div class="section-header">
                 <span class="section-number">05</span>
-                <h2 class="section-title">Projects</h2>
+                <h2 class="section-title">Skills</h2>
             </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <h3 class="item-title"><a href="https://github.com/Raghav-Kochhar/AmericanSignLanguageInterpreter" target="_blank">American Sign Language Interpreter -></a></h3>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4 class="skill-name">LLMs</h4>
+                    <p class="skill-items">Gemini (Vertex AI), OpenAI API, evaluation sets, prompt design, structured outputs, tool calling, MCP</p>
                 </div>
-                <ul class="item-bullets">
-                    <li>Engineered real-time sign-language recognition with EfficientNetV2-S features and an LSTM head (MS-ASL)</li>
-                    <li>Shipped live webcam and video-upload inference via a Streamlit and OpenCV interface</li>
-                </ul>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <h3 class="item-title"><a href="https://github.com/Raghav-Kochhar/SpeechEmotionClassifier" target="_blank">Speech Emotion Classifier -></a></h3>
+                <div class="skill-category">
+                    <h4 class="skill-name">ML and vision</h4>
+                    <p class="skill-items">PyTorch, ONNX Runtime, OpenVINO, TensorRT, INT8 quantization, OpenCV, scikit-learn, TensorFlow</p>
                 </div>
-                <ul class="item-bullets">
-                    <li>Developed a seven-class LSTM emotion classifier on 40-dim MFCC features across 4 corpora (12K samples)</li>
-                    <li>Shipped a Streamlit UI for real-time and batch audio analysis with confidence-scored predictions</li>
-                </ul>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <h3 class="item-title"><a href="https://github.com/Raghav-Kochhar/TrafficPedestrianAnalyzer" target="_blank">Traffic & Pedestrian Analyzer -></a></h3>
+                <div class="skill-category">
+                    <h4 class="skill-name">Backend and data</h4>
+                    <p class="skill-items">Python, SQL, Rust, FastAPI, Pydantic, PostgreSQL, SQLAlchemy, Pub/Sub, Apache Beam</p>
                 </div>
-                <ul class="item-bullets">
-                    <li>Created a YOLOv8x traffic-monitoring system with pedestrian detection and KMeans car-color recognition</li>
-                    <li>Deployed vehicle counting and analytics as an interactive Streamlit app</li>
-                </ul>
-            </div>
-
-            <div class="item">
-                <div class="item-header">
-                    <h3 class="item-title">Automaton: No-Code ML Workflow Platform</h3>
+                <div class="skill-category">
+                    <h4 class="skill-name">Cloud and delivery</h4>
+                    <p class="skill-items">Google Cloud, Docker, GitHub Actions, CI/CD, pytest, Hypothesis</p>
                 </div>
-                <ul class="item-bullets">
-                    <li>Implemented a no-code ML platform for preprocessing, training, tuning, and benchmark visualization</li>
-                </ul>
             </div>
         </section>
 
         <section>
             <div class="section-header">
                 <span class="section-number">06</span>
-                <h2 class="section-title">Technical Skills</h2>
+                <h2 class="section-title">Education</h2>
             </div>
-
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h4 class="skill-name">Languages</h4>
-                    <p class="skill-items">Python (uv, ruff, mypy, pytest), SQL, Bash</p>
+            <div class="education-item">
+                <div class="education-header">
+                    <h3 class="education-school">Vivekananda Institute of Professional Studies -- Technical Campus, New Delhi</h3>
+                    <span class="education-date">2021 -- 2025</span>
                 </div>
-                <div class="skill-category">
-                    <h4 class="skill-name">ML & Deep Learning</h4>
-                    <p class="skill-items">PyTorch, TensorFlow, Hugging Face Transformers, Scikit-learn, ONNX, Pandas, NumPy</p>
-                </div>
-                <div class="skill-category">
-                    <h4 class="skill-name">LLMs & GenAI</h4>
-                    <p class="skill-items">LangChain, RAG pipelines, Prompt Engineering, Vertex AI</p>
-                </div>
-                <div class="skill-category">
-                    <h4 class="skill-name">Computer Vision & Video</h4>
-                    <p class="skill-items">OpenCV, YOLOv8, FFmpeg</p>
-                </div>
-                <div class="skill-category">
-                    <h4 class="skill-name">Web & APIs</h4>
-                    <p class="skill-items">FastAPI, Streamlit, Django, SQLAlchemy, Pydantic</p>
-                </div>
-                <div class="skill-category">
-                    <h4 class="skill-name">Data Engineering</h4>
-                    <p class="skill-items">Apache Beam (Dataflow), Pub/Sub, BigQuery, PySpark, AlloyDB</p>
-                </div>
-                <div class="skill-category">
-                    <h4 class="skill-name">Cloud & DevOps</h4>
-                    <p class="skill-items">GCP (Cloud Run, GKE, GCS, Cloud Tasks, Cloud Build), Docker, GitHub Actions</p>
-                </div>
+                <p class="education-degree">B.Tech, Artificial Intelligence and Machine Learning (GPA 9.03/10)</p>
             </div>
         </section>
     </div>
