@@ -12,6 +12,7 @@ I'm an AI/ML engineer based in Metro Vancouver, Canada. I build LLM and computer
 
 - [**coldstart-bench**](https://github.com/Raghav-Kochhar/coldstart-bench): can AI coding agents work in a language they have never seen? Four Claude models, ten tasks, hidden tests and blind code review ([charts](https://raghav-kochhar.github.io/coldstart-bench/results/report.html)).
 - [**bdictate**](https://github.com/Raghav-Kochhar/bdictate): offline dictation for Windows. The speech-to-text engine runs on the CPU and uses no ML library.
+- [**furrow**](https://github.com/Raghav-Kochhar/furrow): an issue tracker for the terminal, with a command line and an MCP server for AI agents. TypeScript and React, built by Claude agents under my direction.
 - [**rune-decks**](https://github.com/Raghav-Kochhar/rune-decks): lets AI agents write slide decks as JSON, checks every slide, and returns exact fix hints. Rust, with an MCP server.
 - [**deepagent**](https://github.com/Raghav-Kochhar/deepagent): a coding agent in Python with tool calling, saved sessions, context compaction and plug-ins.
 - [**taurus**](https://github.com/Raghav-Kochhar/taurus): a torrent client written in Rust.
